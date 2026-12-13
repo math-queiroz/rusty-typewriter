@@ -1,6 +1,6 @@
-{{/* A sanitized summary that will get the first paragraph content or .Page.Params.Summary */}}
+{{/* A sanitized summary that will get the first paragraph content or .Page.RawSummary */}}
 
-{{- with .Page.Params.Summary -}}
+{{- with .Page.RawSummary -}}
   {{- . -}}
 {{- else -}}
   {{- $first_p_match := (findRE `<p>(.*?)</p>` .Content 1) -}}
